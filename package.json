@@ -3,7 +3,7 @@
   "description": "VanJS rendering layer for @git-diff-view/core",
   "author": "dangayle",
   "license": "MIT",
-  "version": "0.1.5",
+  "version": "0.1.0",
   "main": "./dist/vanjs-git-diff-view.cjs",
   "type": "module",
   "types": "index.d.ts",
